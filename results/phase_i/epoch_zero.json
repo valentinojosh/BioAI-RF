@@ -1,0 +1,185 @@
+{
+  "observed_at": "2026-12-07T17:56:35+00:00",
+  "partition": "corrected_clean_validation",
+  "samples_per_seed": 516,
+  "seconds": 2.8592181999993045,
+  "models": [
+    {
+      "seed": 42,
+      "initial_model_sha256": "3d24d82422ab9dff02828f83f18f7dbeb2feb74073c4359957d35a4681cdb2b4",
+      "after_sha256": "3d24d82422ab9dff02828f83f18f7dbeb2feb74073c4359957d35a4681cdb2b4",
+      "state_unchanged": true,
+      "validation": {
+        "n": 516,
+        "accuracy": 0.7364341085271318,
+        "balanced_accuracy": 0.49868766404199477,
+        "sensitivity": 0.9973753280839895,
+        "specificity": 0.0,
+        "precision": 0.7378640776699029,
+        "f1": 0.8482142857142857,
+        "auroc": 0.12304850782541071,
+        "tn": 0,
+        "fp": 135,
+        "fn": 1,
+        "tp": 380,
+        "true_normal": 135,
+        "true_pneumonia": 381,
+        "predicted_normal": 1,
+        "predicted_pneumonia": 515,
+        "mean_confidence": 0.5307531415723091,
+        "correct_confidence": 0.5255250433557912,
+        "incorrect_confidence": 0.5453610630596385,
+        "confidence_accuracy_gap": -0.20568096695482263,
+        "ece": 0.29358923562275346,
+        "brier": 0.24433290500421267,
+        "negative_log_likelihood": 0.6818523120790915,
+        "high_confidence_errors": 0,
+        "high_confidence_n": 0,
+        "high_confidence_error_frequency": 0.0,
+        "high_confidence_error_rate": null,
+        "high_confidence_coverage": 0.0,
+        "high_confidence_fraction_of_errors": 0.0
+      },
+      "first_epoch": {
+        "clean": {
+          "accuracy": 0.8682170542635659,
+          "balanced_accuracy": 0.7481481481481481,
+          "auroc": 0.9780596869835716,
+          "loss": 0.3000275367914244,
+          "sensitivity": 1.0,
+          "specificity": 0.4962962962962963
+        },
+        "corruption_augmented": {
+          "accuracy": 0.8972868217054264,
+          "balanced_accuracy": 0.8969670457859433,
+          "auroc": 0.9553708564207252,
+          "loss": 0.2531963910243308,
+          "sensitivity": 0.8976377952755905,
+          "specificity": 0.8962962962962963
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "initial_model_sha256": "261c8462ea47b117c308600186b3cbc1e3d9d4b17b2df416adb04b9df1b55bb1",
+      "after_sha256": "261c8462ea47b117c308600186b3cbc1e3d9d4b17b2df416adb04b9df1b55bb1",
+      "state_unchanged": true,
+      "validation": {
+        "n": 516,
+        "accuracy": 0.7364341085271318,
+        "balanced_accuracy": 0.49868766404199477,
+        "sensitivity": 0.9973753280839895,
+        "specificity": 0.0,
+        "precision": 0.7378640776699029,
+        "f1": 0.8482142857142857,
+        "auroc": 0.38403810634781765,
+        "tn": 0,
+        "fp": 135,
+        "fn": 1,
+        "tp": 380,
+        "true_normal": 135,
+        "true_pneumonia": 381,
+        "predicted_normal": 1,
+        "predicted_pneumonia": 515,
+        "mean_confidence": 0.6629230533690416,
+        "correct_confidence": 0.6578074607409929,
+        "incorrect_confidence": 0.6772166210062364,
+        "confidence_accuracy_gap": -0.0735110551580902,
+        "ece": 0.12160881464333499,
+        "brier": 0.2102921179409121,
+        "negative_log_likelihood": 0.612410164111798,
+        "high_confidence_errors": 0,
+        "high_confidence_n": 0,
+        "high_confidence_error_frequency": 0.0,
+        "high_confidence_error_rate": null,
+        "high_confidence_coverage": 0.0,
+        "high_confidence_fraction_of_errors": 0.0
+      },
+      "first_epoch": {
+        "clean": {
+          "accuracy": 0.9263565891472868,
+          "balanced_accuracy": 0.90469524642753,
+          "auroc": 0.9761543695926898,
+          "loss": 0.16767475216887717,
+          "sensitivity": 0.9501312335958005,
+          "specificity": 0.8592592592592593
+        },
+        "corruption_augmented": {
+          "accuracy": 0.939922480620155,
+          "balanced_accuracy": 0.9282298046077573,
+          "auroc": 0.9876932050160396,
+          "loss": 0.14107358178427054,
+          "sensitivity": 0.952755905511811,
+          "specificity": 0.9037037037037037
+        }
+      }
+    },
+    {
+      "seed": 456,
+      "initial_model_sha256": "d1f785cbedbb1948f7db8d92c9bf4244d202f1a22aba5aa48515c0cfc8d64e52",
+      "after_sha256": "d1f785cbedbb1948f7db8d92c9bf4244d202f1a22aba5aa48515c0cfc8d64e52",
+      "state_unchanged": true,
+      "validation": {
+        "n": 516,
+        "accuracy": 0.7383720930232558,
+        "balanced_accuracy": 0.5,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "precision": 0.7383720930232558,
+        "f1": 0.8494983277591973,
+        "auroc": 0.12405949256342957,
+        "tn": 0,
+        "fp": 135,
+        "fn": 0,
+        "tp": 381,
+        "true_normal": 135,
+        "true_pneumonia": 381,
+        "predicted_normal": 0,
+        "predicted_pneumonia": 516,
+        "mean_confidence": 0.6219642008690871,
+        "correct_confidence": 0.6138558365854379,
+        "incorrect_confidence": 0.644847806736275,
+        "confidence_accuracy_gap": -0.11640789215416869,
+        "ece": 0.14802251571370645,
+        "brier": 0.21928919310192588,
+        "negative_log_likelihood": 0.6318594091370163,
+        "high_confidence_errors": 0,
+        "high_confidence_n": 0,
+        "high_confidence_error_frequency": 0.0,
+        "high_confidence_error_rate": null,
+        "high_confidence_coverage": 0.0,
+        "high_confidence_fraction_of_errors": 0.0
+      },
+      "first_epoch": {
+        "clean": {
+          "accuracy": 0.9437984496124031,
+          "balanced_accuracy": 0.9165062700495772,
+          "auroc": 0.9794983960338292,
+          "loss": 0.1504634886749031,
+          "sensitivity": 0.973753280839895,
+          "specificity": 0.8592592592592593
+        },
+        "corruption_augmented": {
+          "accuracy": 0.9554263565891473,
+          "balanced_accuracy": 0.9411198600174978,
+          "auroc": 0.9900262467191602,
+          "loss": 0.11175838736600655,
+          "sensitivity": 0.9711286089238845,
+          "specificity": 0.9111111111111111
+        }
+      }
+    }
+  ],
+  "class_counts": [
+    135,
+    381
+  ],
+  "majority_pneumonia_baseline": {
+    "accuracy": 0.7383720930232558,
+    "balanced_accuracy": 0.5,
+    "auroc": 0.5,
+    "predicted_normal": 0,
+    "predicted_pneumonia": 516
+  },
+  "limitations": "A finite-cohort initialization diagnostic cannot resolve patient independence, shortcuts, acquisition confounding, or source-domain bias."
+}

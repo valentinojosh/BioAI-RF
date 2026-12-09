@@ -1,0 +1,81 @@
+{
+  "experiment_id": "rf-c4968a007d",
+  "training_commit": "d639e24b77fe22f7804ba77207225f898d42cdaa",
+  "configuration": {
+    "path": "configs/pneumonia.yaml",
+    "sha256": "5b746435d3c9badd716e39ede94e92f210cf67682b1027fc58b0499bd8981e0a",
+    "resolved_sha256": "2fd51f7f4bae14c1d5ecc28a703a70d8a3d45a8f8e3a91857521b389ffc39a60"
+  },
+  "correction_manifest_sha256": "9a546d43944e15e80c8bd776b6ec181b64d4cbcf002d2fa1ea67fdf85b71cc67",
+  "dataset_archives": [
+    {
+      "record": 10519652,
+      "version": "3.0",
+      "license": "CC BY 4.0",
+      "filename": "pneumoniamnist_224.npz",
+      "url": "https://zenodo.org/api/records/10519652/files/pneumoniamnist_224.npz/content",
+      "md5": "d6a3c71de1b945ea11211b03746c1fe1",
+      "sha256": "2a6faaca43872b4bcf4154a79625631ab29683b41e265ab7936d0513351fe591"
+    },
+    {
+      "record": 11471504,
+      "version": "0.1.0",
+      "license": "CC BY 4.0",
+      "filename": "pneumoniamnist.zip",
+      "url": "https://zenodo.org/api/records/11471504/files/pneumoniamnist.zip/content",
+      "md5": "c499a47a64a000b579b23920bf80a95a",
+      "sha256": "d52bb3ff747c81ed8973afb6fcd40ff4e6411c4ab0cc46b563448d95ec94931f"
+    }
+  ],
+  "normalization": {
+    "method": "global grayscale uint8/255 population moments",
+    "samples": 4708,
+    "pixels": 236228608,
+    "mean": 0.5716588786607198,
+    "std": 0.17703843274500217
+  },
+  "selected_checkpoints": [
+    {
+      "strategy": "clean",
+      "seed": 42,
+      "best_epoch": 16,
+      "best_sha256": "b6dad2703c3436d9c40ca44d4f25964b38e5257da0610eecfe95cf2f345123a7"
+    },
+    {
+      "strategy": "corruption_augmented",
+      "seed": 42,
+      "best_epoch": 8,
+      "best_sha256": "8f9055adc56cee529dee7200ba7e30764f32e7213566c5a56704e49d7a803cb6"
+    },
+    {
+      "strategy": "clean",
+      "seed": 123,
+      "best_epoch": 9,
+      "best_sha256": "5511e9f7d35267c04d1ff3e0dff155d96ee23d5c62dd4dd347bae5c5cb655872"
+    },
+    {
+      "strategy": "corruption_augmented",
+      "seed": 123,
+      "best_epoch": 19,
+      "best_sha256": "5bbebbc1117729cda84d3597ae964597ab97892ca035667749a22bd4bc6f220f"
+    },
+    {
+      "strategy": "clean",
+      "seed": 456,
+      "best_epoch": 9,
+      "best_sha256": "996aac16fa1401d9e0fea7c394d40ae993ba1e436fb92158ba1432b6b1bc8e04"
+    },
+    {
+      "strategy": "corruption_augmented",
+      "seed": 456,
+      "best_epoch": 14,
+      "best_sha256": "c879313d02458bd82f28e9fc4e7193c30bd94e47683a4d9d11bbef4ea80d0de0"
+    }
+  ],
+  "verification": {
+    "predictions": 59904,
+    "model_conditions": 96,
+    "aggregate_verified": true,
+    "evidence_availability": "The source snapshot includes aggregate results. Individual predictions and trained weights are retained privately."
+  }
+}

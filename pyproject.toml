@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bioai-rf"
+version = "0.1.0"
+description = "Biomedical image classification robustness and calibration research"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+    "numpy==2.2.6",
+    "scikit-learn==1.7.2",
+    "scipy==1.18.1",
+    "matplotlib==3.10.9",
+    "PyYAML==6.0.3",
+    "Pillow==11.3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "ruff==0.13.3"]
+
+[project.scripts]
+bioai-rf = "bioai_rf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: end-to-end software or official augmentation verification"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use BioAI-RF, cite this software and the datasets used in your experiment."
+title: BioAI Reliability Framework
+type: software
+authors:
+  - given-names: Josh
+    family-names: Valentino
+license: MIT

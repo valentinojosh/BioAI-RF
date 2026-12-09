@@ -1,0 +1,52 @@
+protocol: robustness_v2
+strategy: clean
+dataset:
+  name: pneumoniamnist
+  path: ../data
+  resolution: 224
+  corruptions: [gaussian_noise, gaussian_blur, contrast_down]
+  severities: [1, 2, 3, 4, 5]
+  manifest: ../data/manifests/pneumonia-corrected.json
+  manifest_sha256: 9a546d43944e15e80c8bd776b6ec181b64d4cbcf002d2fa1ea67fdf85b71cc67
+model:
+  architecture: resnet18
+  initialization: random
+  classes: 2
+training:
+  seed: 42
+  batch_size: 32
+  workers: 0
+  pin_memory: true
+  device: cuda
+  mixed_precision: true
+  deterministic: false
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler_patience: 4
+  scheduler_factor: 0.5
+  minimum_lr: 0.000001
+  minimum_epochs: 30
+  early_stopping_patience: 15
+  improvement_tolerance: 0.0001
+  progress_batches: 20
+profiles:
+  smoke_epochs: 2
+  smoke_train: 64
+  smoke_validation: 64
+  preliminary_epochs: 10
+  full_epochs: 100
+calibration:
+  bins: 15
+  high_confidence: 0.90
+  bootstrap_replicates: 1000
+  bootstrap_seed: 903
+augmentation:
+  provider: medmnistc
+  version: 0.1.0
+  wheel: ../data/providers/medmnistc-0.1.0-py3-none-any.whl
+  categories: [original, gaussian_noise, gaussian_blur]
+  original_probability: 0.50
+  noise_probability: 0.25
+  blur_probability: 0.25
+  severity_sampling: uniform_discrete_1_to_5
+output: ../outputs/robustness_v2

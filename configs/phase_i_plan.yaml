@@ -1,0 +1,6 @@
+schema_version: 1
+base_configuration: pneumonia.yaml
+strategies: [clean, corruption_augmented]
+seeds: [42, 123, 456]
+comparison: matched
+artifact_policy: portable-review
